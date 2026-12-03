@@ -33,7 +33,7 @@ The eight v0.1.1 image notices are available on the linked release.
 ## manager on linux/amd64
 
 Manifest digest `sha256:4ef51242fb95155db9801fe4be901315b324a33bbef77b7213f2d929a613f3c2`
-- v0.1.1 manifest digest `sha256:30dda3462eefdd6d06976c0d79b9291eebd320dad0cf64f57488f5d82e7b69f4`
+- v0.1.1 manifest digest `sha256:7d3b051f26483ffb19dcb52fcaccbb647381e80b5d43c9c35c2d03190966f59a`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Manifest digest `sha256:4ef51242fb95155db9801fe4be901315b324a33bbef77b7213f2d929
 ## sandbox_base on linux/amd64
 
 Manifest digest `sha256:ac1c7d493c1d2cf9e9ae014651d3e1d4494e3a8cc1adc553ac25bb27b80a3ae2`
-- v0.1.1 manifest digest `sha256:7e0b91ff5187c3e9a04557a328310c3f24b4bc7cfac3023d7ee2272c0fe7b5fa`
+- v0.1.1 manifest digest `sha256:039a094617e6c670f9b609f072921bcbd9bf7d597285744dbab2e9778479ee1e`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
@@ -168,7 +168,7 @@ Manifest digest `sha256:ac1c7d493c1d2cf9e9ae014651d3e1d4494e3a8cc1adc553ac25bb27
 ## sandbox_prerequisites on linux/amd64
 
 Manifest digest `sha256:f5c96f83bb183b067e419a82ad1d5257ba2e1db42e3e4dce925db8180f35f643`
-- v0.1.1 manifest digest `sha256:ba349424379797a70e56f6bf56fafe3d1a0b8297014321bd0dae96a53748ac75`
+- v0.1.1 manifest digest `sha256:99a1180dee1e8bb764f4fcb29be057c9fcd0c463cb5ddf491ee2e955be985518`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
@@ -292,7 +292,7 @@ Manifest digest `sha256:f5c96f83bb183b067e419a82ad1d5257ba2e1db42e3e4dce925db818
 ## tool_worker on linux/amd64
 
 Manifest digest `sha256:5e4707e201510d203e7468e782f83d63f0959dea4a3d951ca12ecee53e215f6f`
-- v0.1.1 manifest digest `sha256:eafa016a18a10ed4b3e11045b288cdaad780b074ea6754c4b3fb7eaa6b33657d`
+- v0.1.1 manifest digest `sha256:d915b2efe5d98c7c7b78988f665d80aeef0354714752220f2d8adc26b798453e`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
@@ -321,7 +321,7 @@ Manifest digest `sha256:5e4707e201510d203e7468e782f83d63f0959dea4a3d951ca12ecee5
 ## manager on linux/arm64
 
 Manifest digest `sha256:1b1beff7189d278f5c88c013853800c824f2cb328f61f743ff2c175fe64face5`
-- v0.1.1 manifest digest `sha256:f0ece4b31883c24c6e859483ec5f17f1c500a2c1d4d73d69be640c1fac35f98d`
+- v0.1.1 manifest digest `sha256:dace8503aa4b9761b642bc99da03ee48c6ae40f2ff63e53e2e5659d574d03463`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
@@ -332,7 +332,7 @@ Manifest digest `sha256:1b1beff7189d278f5c88c013853800c824f2cb328f61f743ff2c175f
 ## sandbox_base on linux/arm64
 
 Manifest digest `sha256:67ff00218b0d1d45ea6836800e272e237168afd557ed3626ad49930002a0a66a`
-- v0.1.1 manifest digest `sha256:93f11d0109f19e3029fa3b0f61f8522f3570e5b6c7848c77c90f5c3c25a0e80a`
+- v0.1.1 manifest digest `sha256:8bd224a345df937eb8f2d395ba37134c254e2e8d5c975303c2b56b2135646b9d`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
@@ -456,7 +456,7 @@ Manifest digest `sha256:67ff00218b0d1d45ea6836800e272e237168afd557ed3626ad499300
 ## sandbox_prerequisites on linux/arm64
 
 Manifest digest `sha256:26c413f810ded205af4c12b9a51fc9bfd332479645c881108772c8dc5176c915`
-- v0.1.1 manifest digest `sha256:6c3cb58633ba438f4d211650f9985daee9345d6ee3abb53cfd0ae7b7535405c3`
+- v0.1.1 manifest digest `sha256:ad2e7401a5bea8cad80ace3e14790f3910948eb51575f7fff5832698e90a3cf8`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
@@ -580,7 +580,7 @@ Manifest digest `sha256:26c413f810ded205af4c12b9a51fc9bfd332479645c881108772c8dc
 ## tool_worker on linux/arm64
 
 Manifest digest `sha256:47a6b3007e4c5a44b7a45ccd318d0020f827340865e8ae9309ce4efdd9e5a5b9`
-- v0.1.1 manifest digest `sha256:44d1155b9152a7252495f715b8b6bfe7561ec6036d3855221101aa294380f7cd`
+- v0.1.1 manifest digest `sha256:293e9a64099d0b6bdeae4203283598ea786c9449401a9fba1a8f7b5883d951c4`
 
 | Binary package | Binary version | Source package | Exact source version | Layer | Asset and member directory |
 |---|---|---|---|---|---|
