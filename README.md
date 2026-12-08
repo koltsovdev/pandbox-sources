@@ -9,6 +9,7 @@ This index maps binary packages in Pandbox v0.1.0 and v0.1.1 to their correspond
 | alpine | [pandbox-sources-v0.1.0-alpine.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-alpine.tar.gz) | 136727204 | `be1f9dd6f351780f40d0858ee6e29fcc945a2d45af1ce92ec6be9a77c93f1f71` |
 | debian | [pandbox-sources-v0.1.0-debian.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) | 318518637 | `9585cbf6b036a1a7b931b9fc92f91515c3cb867f863e14b3710ee6a827ae99bf` |
 | debian (GnuTLS) | [pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz) | 6513797 | `19e8d571a368bbf71b05df35a149dfcd0617e40df7adc59569dc575722dbfe15` |
+| debian (libgcrypt20) | [pandbox-sources-libgcrypt20-1.10.1-3.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) | 3820886 | `70e724fe15d0dfed4852939b14c47dfa28e3d82c3b39413d527a6f6bc3af6483` |
 
 Each archive contains its own file manifest with upstream URLs and checksums.
 Each Debian directory contains the matching .dsc and every source archive named by it.
@@ -22,11 +23,13 @@ The Alpine archive also includes the MPL-covered Ada and CA certificate inputs.
 | alpine | [pandbox-sources-v0.1.1-alpine.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-v0.1.1-alpine.tar.gz) | 136727204 | `be1f9dd6f351780f40d0858ee6e29fcc945a2d45af1ce92ec6be9a77c93f1f71` |
 | debian | [pandbox-sources-v0.1.1-debian.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-v0.1.1-debian.tar.gz) | 318518637 | `9585cbf6b036a1a7b931b9fc92f91515c3cb867f863e14b3710ee6a827ae99bf` |
 | debian (GnuTLS) | [pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz) | 6513797 | `19e8d571a368bbf71b05df35a149dfcd0617e40df7adc59569dc575722dbfe15` |
+| debian (libgcrypt20) | [pandbox-sources-libgcrypt20-1.10.1-3.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) | 3820886 | `70e724fe15d0dfed4852939b14c47dfa28e3d82c3b39413d527a6f6bc3af6483` |
 
 The binary-to-source tables below apply to both releases.
 For v0.1.1, use the corresponding v0.1.1 archive above and the listed member
 directory. For libgnutls30 on either architecture, use the separate v0.1.1
-GnuTLS archive. The manifest digests below identify v0.1.0. The audited
+GnuTLS archive. For libgcrypt20 on either architecture, use the separate
+libgcrypt20 archive of the same release. The manifest digests below identify v0.1.0. The audited
 v0.1.1 digests will be listed before the images are published.
 The eight v0.1.1 image notices are available on the linked release.
 
@@ -97,6 +100,7 @@ Manifest digest `sha256:ac1c7d493c1d2cf9e9ae014651d3e1d4494e3a8cc1adc553ac25bb27
 | libext2fs2 | 1.47.0-2+b2 | e2fsprogs | 1.47.0-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/e2fsprogs/1.47.0-2/` |
 | libffi8 | 3.4.4-1 | libffi | 3.4.4-1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/libffi/3.4.4-1/` |
 | libgcc-s1 | 12.2.0-14+deb12u1 | gcc-12 | 12.2.0-14+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gcc-12/12.2.0-14+deb12u1/` |
+| libgcrypt20 | 1.10.1-3 | libgcrypt20 | 1.10.1-3 | Merged filesystem | [debian (libgcrypt20)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) `debian/libgcrypt20/1.10.1-3/` |
 | libgdbm-compat4 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgdbm6 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgmp10 | 2:6.2.1+dfsg1-1.1 | gmp | 2:6.2.1+dfsg1-1.1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gmp/2%3A6.2.1+dfsg1-1.1/` |
@@ -221,6 +225,7 @@ Manifest digest `sha256:f5c96f83bb183b067e419a82ad1d5257ba2e1db42e3e4dce925db818
 | libext2fs2 | 1.47.0-2+b2 | e2fsprogs | 1.47.0-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/e2fsprogs/1.47.0-2/` |
 | libffi8 | 3.4.4-1 | libffi | 3.4.4-1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/libffi/3.4.4-1/` |
 | libgcc-s1 | 12.2.0-14+deb12u1 | gcc-12 | 12.2.0-14+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gcc-12/12.2.0-14+deb12u1/` |
+| libgcrypt20 | 1.10.1-3 | libgcrypt20 | 1.10.1-3 | Merged filesystem | [debian (libgcrypt20)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) `debian/libgcrypt20/1.10.1-3/` |
 | libgdbm-compat4 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgdbm6 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgmp10 | 2:6.2.1+dfsg1-1.1 | gmp | 2:6.2.1+dfsg1-1.1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gmp/2%3A6.2.1+dfsg1-1.1/` |
@@ -385,6 +390,7 @@ Manifest digest `sha256:67ff00218b0d1d45ea6836800e272e237168afd557ed3626ad499300
 | libext2fs2 | 1.47.0-2+b2 | e2fsprogs | 1.47.0-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/e2fsprogs/1.47.0-2/` |
 | libffi8 | 3.4.4-1 | libffi | 3.4.4-1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/libffi/3.4.4-1/` |
 | libgcc-s1 | 12.2.0-14+deb12u1 | gcc-12 | 12.2.0-14+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gcc-12/12.2.0-14+deb12u1/` |
+| libgcrypt20 | 1.10.1-3 | libgcrypt20 | 1.10.1-3 | Merged filesystem | [debian (libgcrypt20)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) `debian/libgcrypt20/1.10.1-3/` |
 | libgdbm-compat4 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgdbm6 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgmp10 | 2:6.2.1+dfsg1-1.1 | gmp | 2:6.2.1+dfsg1-1.1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gmp/2%3A6.2.1+dfsg1-1.1/` |
@@ -509,6 +515,7 @@ Manifest digest `sha256:26c413f810ded205af4c12b9a51fc9bfd332479645c881108772c8dc
 | libext2fs2 | 1.47.0-2+b2 | e2fsprogs | 1.47.0-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/e2fsprogs/1.47.0-2/` |
 | libffi8 | 3.4.4-1 | libffi | 3.4.4-1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/libffi/3.4.4-1/` |
 | libgcc-s1 | 12.2.0-14+deb12u1 | gcc-12 | 12.2.0-14+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gcc-12/12.2.0-14+deb12u1/` |
+| libgcrypt20 | 1.10.1-3 | libgcrypt20 | 1.10.1-3 | Merged filesystem | [debian (libgcrypt20)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) `debian/libgcrypt20/1.10.1-3/` |
 | libgdbm-compat4 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgdbm6 | 1.23-3 | gdbm | 1.23-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gdbm/1.23-3/` |
 | libgmp10 | 2:6.2.1+dfsg1-1.1 | gmp | 2:6.2.1+dfsg1-1.1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/gmp/2%3A6.2.1+dfsg1-1.1/` |
