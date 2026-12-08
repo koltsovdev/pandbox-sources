@@ -10,6 +10,7 @@ This index maps binary packages in Pandbox v0.1.0 and v0.1.1 to their correspond
 | debian | [pandbox-sources-v0.1.0-debian.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) | 318518637 | `9585cbf6b036a1a7b931b9fc92f91515c3cb867f863e14b3710ee6a827ae99bf` |
 | debian (GnuTLS) | [pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz) | 6513797 | `19e8d571a368bbf71b05df35a149dfcd0617e40df7adc59569dc575722dbfe15` |
 | debian (libgcrypt20) | [pandbox-sources-libgcrypt20-1.10.1-3.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) | 3820886 | `70e724fe15d0dfed4852939b14c47dfa28e3d82c3b39413d527a6f6bc3af6483` |
+| debian (publicsuffix) | [pandbox-sources-publicsuffix-20230209.2326-1.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-publicsuffix-20230209.2326-1.tar.gz) | 129528 | `ccf5d3472bd15932afa6d001447fe12094675ea1baf5d4bc77646dcb1f634855` |
 
 Each archive contains its own file manifest with upstream URLs and checksums.
 Each Debian directory contains the matching .dsc and every source archive named by it.
@@ -24,12 +25,15 @@ The Alpine archive also includes the MPL-covered Ada and CA certificate inputs.
 | debian | [pandbox-sources-v0.1.1-debian.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-v0.1.1-debian.tar.gz) | 318518637 | `9585cbf6b036a1a7b931b9fc92f91515c3cb867f863e14b3710ee6a827ae99bf` |
 | debian (GnuTLS) | [pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-gnutls28-3.7.9-2-deb12u6.tar.gz) | 6513797 | `19e8d571a368bbf71b05df35a149dfcd0617e40df7adc59569dc575722dbfe15` |
 | debian (libgcrypt20) | [pandbox-sources-libgcrypt20-1.10.1-3.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-libgcrypt20-1.10.1-3.tar.gz) | 3820886 | `70e724fe15d0dfed4852939b14c47dfa28e3d82c3b39413d527a6f6bc3af6483` |
+| debian (publicsuffix) | [pandbox-sources-publicsuffix-20230209.2326-1.tar.gz](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.1/pandbox-sources-publicsuffix-20230209.2326-1.tar.gz) | 129528 | `ccf5d3472bd15932afa6d001447fe12094675ea1baf5d4bc77646dcb1f634855` |
 
 The binary-to-source tables below apply to both releases.
 For v0.1.1, use the corresponding v0.1.1 archive above and the listed member
 directory. For libgnutls30 on either architecture, use the separate v0.1.1
 GnuTLS archive. For libgcrypt20 on either architecture, use the separate
-libgcrypt20 archive of the same release. The manifest digests below identify v0.1.0. The audited
+libgcrypt20 archive of the same release.
+The libpsl5 rows do not point to libpsl's own source: they point to the Public Suffix List that libpsl5 0.21.2-1 carries compiled in, Debian source publicsuffix 20230209.2326-1 under the Mozilla Public License 2.0, in the separate publicsuffix archive of the same release.
+The manifest digests below identify v0.1.0. The audited
 v0.1.1 digests will be listed before the images are published.
 The eight v0.1.1 image notices are available on the linked release.
 
@@ -127,6 +131,7 @@ Manifest digest `sha256:ac1c7d493c1d2cf9e9ae014651d3e1d4494e3a8cc1adc553ac25bb27
 | libpam0g | 1.5.2-6+deb12u2 | pam | 1.5.2-6+deb12u2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/pam/1.5.2-6+deb12u2/` |
 | libperl5.36 | 5.36.0-7+deb12u4 | perl | 5.36.0-7+deb12u4 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/perl/5.36.0-7+deb12u4/` |
 | libproc2-0 | 2:4.0.2-3 | procps | 2:4.0.2-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/procps/2%3A4.0.2-3/` |
+| libpsl5 | 0.21.2-1 | publicsuffix (the Public Suffix List compiled into libpsl5) | 20230209.2326-1 | Merged filesystem | [debian (publicsuffix)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-publicsuffix-20230209.2326-1.tar.gz) `debian/publicsuffix/20230209.2326-1/` |
 | librtmp1 | 2.4+20151223.gitfa8646d.1-2+b2 | rtmpdump | 2.4+20151223.gitfa8646d.1-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/rtmpdump/2.4+20151223.gitfa8646d.1-2/` |
 | libsasl2-2 | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
 | libsasl2-modules-db | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
@@ -252,6 +257,7 @@ Manifest digest `sha256:f5c96f83bb183b067e419a82ad1d5257ba2e1db42e3e4dce925db818
 | libpam0g | 1.5.2-6+deb12u2 | pam | 1.5.2-6+deb12u2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/pam/1.5.2-6+deb12u2/` |
 | libperl5.36 | 5.36.0-7+deb12u4 | perl | 5.36.0-7+deb12u4 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/perl/5.36.0-7+deb12u4/` |
 | libproc2-0 | 2:4.0.2-3 | procps | 2:4.0.2-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/procps/2%3A4.0.2-3/` |
+| libpsl5 | 0.21.2-1 | publicsuffix (the Public Suffix List compiled into libpsl5) | 20230209.2326-1 | Merged filesystem | [debian (publicsuffix)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-publicsuffix-20230209.2326-1.tar.gz) `debian/publicsuffix/20230209.2326-1/` |
 | librtmp1 | 2.4+20151223.gitfa8646d.1-2+b2 | rtmpdump | 2.4+20151223.gitfa8646d.1-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/rtmpdump/2.4+20151223.gitfa8646d.1-2/` |
 | libsasl2-2 | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
 | libsasl2-modules-db | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
@@ -417,6 +423,7 @@ Manifest digest `sha256:67ff00218b0d1d45ea6836800e272e237168afd557ed3626ad499300
 | libpam0g | 1.5.2-6+deb12u2 | pam | 1.5.2-6+deb12u2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/pam/1.5.2-6+deb12u2/` |
 | libperl5.36 | 5.36.0-7+deb12u4 | perl | 5.36.0-7+deb12u4 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/perl/5.36.0-7+deb12u4/` |
 | libproc2-0 | 2:4.0.2-3 | procps | 2:4.0.2-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/procps/2%3A4.0.2-3/` |
+| libpsl5 | 0.21.2-1 | publicsuffix (the Public Suffix List compiled into libpsl5) | 20230209.2326-1 | Merged filesystem | [debian (publicsuffix)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-publicsuffix-20230209.2326-1.tar.gz) `debian/publicsuffix/20230209.2326-1/` |
 | librtmp1 | 2.4+20151223.gitfa8646d.1-2+b2 | rtmpdump | 2.4+20151223.gitfa8646d.1-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/rtmpdump/2.4+20151223.gitfa8646d.1-2/` |
 | libsasl2-2 | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
 | libsasl2-modules-db | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
@@ -542,6 +549,7 @@ Manifest digest `sha256:26c413f810ded205af4c12b9a51fc9bfd332479645c881108772c8dc
 | libpam0g | 1.5.2-6+deb12u2 | pam | 1.5.2-6+deb12u2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/pam/1.5.2-6+deb12u2/` |
 | libperl5.36 | 5.36.0-7+deb12u4 | perl | 5.36.0-7+deb12u4 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/perl/5.36.0-7+deb12u4/` |
 | libproc2-0 | 2:4.0.2-3 | procps | 2:4.0.2-3 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/procps/2%3A4.0.2-3/` |
+| libpsl5 | 0.21.2-1 | publicsuffix (the Public Suffix List compiled into libpsl5) | 20230209.2326-1 | Merged filesystem | [debian (publicsuffix)](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-publicsuffix-20230209.2326-1.tar.gz) `debian/publicsuffix/20230209.2326-1/` |
 | librtmp1 | 2.4+20151223.gitfa8646d.1-2+b2 | rtmpdump | 2.4+20151223.gitfa8646d.1-2 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/rtmpdump/2.4+20151223.gitfa8646d.1-2/` |
 | libsasl2-2 | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
 | libsasl2-modules-db | 2.1.28+dfsg-10+deb12u1 | cyrus-sasl2 | 2.1.28+dfsg-10+deb12u1 | Merged filesystem | [debian](https://github.com/koltsovdev/pandbox-sources/releases/download/v0.1.0/pandbox-sources-v0.1.0-debian.tar.gz) `debian/cyrus-sasl2/2.1.28+dfsg-10+deb12u1/` |
